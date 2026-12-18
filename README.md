@@ -4,6 +4,16 @@
 
 ![AIDeploy Studio 首页预览](preview.png)
 
+## 直接下载运行版（解压即用）
+
+已经打包好可直接运行的完整运行版（内置四个 AI 运行时与 Qt 运行库，**无需安装 Qt / Python / Node**，解压后双击 AIDeployStudio.exe 即可使用）：
+
+- **百度网盘**：通过网盘分享的文件：AIDeployStudio-运行版.rar
+  - 链接：https://pan.baidu.com/s/1PoAAS2PViv2EWc2mjqMPig?pwd=y136
+  - 提取码：y136
+
+> 解压后请保持整个文件夹完整（AIDeployStudio.exe 与 Runtime\ 必须同级），不要只把 exe 单独拖出来。
+
 ## 功能亮点
 
 - **四合一统一外壳**：四个原独立页面合并到一个 `QStackedWidget`，首页显示四个 AI 的运行环境就绪状态，左侧「功能导航」随时切换。
@@ -63,7 +73,7 @@ mingw32-make -j4
 
 ## 运行版说明（不在本仓库内）
 
-完整运行版 `AIDeployStudio-运行版\` 约 **1.2 GB**，其中 `Runtime\` 内置了四个 AI 的运行程序：
+完整运行版 `AIDeployStudio-运行版\` 约 **1.2 GB**（已打包为 `AIDeployStudio-运行版.rar` 上传至百度网盘，下载方式见上方「直接下载运行版」），其中 `Runtime\` 内置了四个 AI 的运行程序：
 
 ```text
 AIDeployStudio-运行版/
