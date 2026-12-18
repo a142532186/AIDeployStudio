@@ -6,11 +6,11 @@
 
 ## 直接下载运行版（解压即用）
 
-已经打包好可直接运行的完整运行版（内置四个 AI 运行时与 Qt 运行库，**无需安装 Qt / Python / Node**，解压后双击 AIDeployStudio.exe 即可使用）：
+已经打包好可直接运行的完整运行版（内置四个 AI 运行时与 Qt 运行库，**无需安装 Qt / Python / Node**，解压后双击 `AIDeployStudio.exe` 即可使用）：
 
-- **百度网盘**：通过网盘分享的文件：AIDeployStudio-运行版.rar
+- **百度网盘**：通过网盘分享的文件：`AIDeployStudio-运行版.rar`
   - 链接：https://pan.baidu.com/s/1PoAAS2PViv2EWc2mjqMPig?pwd=y136
-  - 提取码：y136
+  - 提取码：`y136`
 
 > 解压后请保持整个文件夹完整（AIDeployStudio.exe 与 Runtime\ 必须同级），不要只把 exe 单独拖出来。
 
